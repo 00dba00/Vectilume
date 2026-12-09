@@ -2493,5 +2493,20 @@
       "counter-clockwise"
     ],
     "request": 16
+  },
+  {
+    "id": "wrench-circle",
+    "label": "Wrench circle",
+    "group": "actions",
+    "groupLabel": "Actions",
+    "keywords": [
+      "wrench",
+      "ring spanner",
+      "box-end",
+      "hexagon",
+      "letter o",
+      "wordmark"
+    ],
+    "request": 30
   }
 ]
