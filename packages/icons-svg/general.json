@@ -2508,5 +2508,20 @@
       "wordmark"
     ],
     "request": 30
+  },
+  {
+    "id": "wrench",
+    "label": "Wrench",
+    "group": "actions",
+    "groupLabel": "Actions",
+    "keywords": [
+      "spanner",
+      "open-end",
+      "tool",
+      "repair",
+      "maintenance",
+      "settings"
+    ],
+    "request": 31
   }
 ]
