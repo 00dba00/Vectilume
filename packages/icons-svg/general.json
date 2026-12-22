@@ -2523,5 +2523,45 @@
       "settings"
     ],
     "request": 31
+  },
+  {
+    "id": "head-hard-hat",
+    "label": "Head with hard hat",
+    "group": "people",
+    "groupLabel": "People & communication",
+    "keywords": [
+      "hard hat",
+      "safety helmet",
+      "head protection",
+      "construction",
+      "worker",
+      "ppe",
+      "site safety",
+      "kaciga",
+      "zaštitna kaciga",
+      "gradilište",
+      "radnik",
+      "zaštita na radu"
+    ]
+  },
+  {
+    "id": "hard-hat",
+    "label": "Hard hat",
+    "group": "people",
+    "groupLabel": "People & communication",
+    "keywords": [
+      "helmet",
+      "safety helmet",
+      "head protection",
+      "construction",
+      "worker",
+      "ppe",
+      "site safety",
+      "kaciga",
+      "zaštitna kaciga",
+      "gradilište",
+      "radnik",
+      "zaštita na radu"
+    ]
   }
 ]
