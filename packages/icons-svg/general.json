@@ -2846,5 +2846,30 @@
       "gradnja",
       "gradilište"
     ]
+  },
+  {
+    "id": "drywall",
+    "label": "Drywall",
+    "group": "construction",
+    "groupLabel": "Construction",
+    "keywords": [
+      "plasterboard",
+      "gypsum board",
+      "sheetrock",
+      "partition wall",
+      "metal studs",
+      "screws",
+      "rigips",
+      "gips",
+      "gipsana ploča",
+      "gipskarton",
+      "knauf",
+      "suha gradnja",
+      "pregradni zid",
+      "metalni profili",
+      "construction",
+      "gradnja",
+      "gradilište"
+    ]
   }
 ]
