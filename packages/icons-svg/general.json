@@ -2821,5 +2821,30 @@
       "gradnja",
       "gradilište"
     ]
+  },
+  {
+    "id": "heat-pump",
+    "label": "Heat pump",
+    "group": "construction",
+    "groupLabel": "Construction",
+    "keywords": [
+      "outdoor unit",
+      "air source heat pump",
+      "fan",
+      "heating",
+      "cooling",
+      "hvac",
+      "air conditioner",
+      "toplinska pumpa",
+      "dizalica topline",
+      "vanjska jedinica",
+      "ventilator",
+      "grijanje",
+      "hlađenje",
+      "klima",
+      "construction",
+      "gradnja",
+      "gradilište"
+    ]
   }
 ]
