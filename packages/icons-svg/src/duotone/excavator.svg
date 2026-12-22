@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="var(--icon-primary, currentColor)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 14V11a1 1 0 0 1 1-1H5V6a1 1 0 0 1 1-1H9.4a1 1 0 0 1 .9.6L12 10V14Z" fill="var(--icon-secondary, currentColor)" stroke="none" fill-rule="evenodd"/>
+  <path d="M5 17H12a2 2 0 0 1 2 2V19a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2V19a2 2 0 0 1 2 -2Z" fill="var(--icon-secondary, currentColor)" stroke="none" fill-rule="evenodd"/>
+  <path d="M21 12V14.5A3.2 3.2 0 0 1 15.8 17Z" fill="var(--icon-secondary, currentColor)" stroke="none" fill-rule="evenodd"/>
+  <path d="M3 14V11a1 1 0 0 1 1-1H5V6a1 1 0 0 1 1-1H9.4a1 1 0 0 1 .9.6L12 10V14Z"/>
+  <path d="M5 17H12a2 2 0 0 1 2 2V19a2 2 0 0 1 -2 2H5a2 2 0 0 1 -2 -2V19a2 2 0 0 1 2 -2Z"/>
+  <path d="M21 12V14.5A3.2 3.2 0 0 1 15.8 17Z"/>
+  <path d="M8.5 14V17"/>
+  <path d="M12 11L15.5 3.5L21 7.5V12"/>
+  <path d="M5 10H12"/>
+</svg>

@@ -2563,5 +2563,263 @@
       "radnik",
       "zaštita na radu"
     ]
+  },
+  {
+    "id": "excavator",
+    "label": "Excavator",
+    "group": "construction",
+    "groupLabel": "Construction",
+    "keywords": [
+      "digger",
+      "backhoe",
+      "earthworks",
+      "trench",
+      "dig",
+      "bager",
+      "iskop",
+      "rov",
+      "zemljani radovi",
+      "construction",
+      "gradnja",
+      "gradilište"
+    ]
+  },
+  {
+    "id": "rebar",
+    "label": "Rebar",
+    "group": "construction",
+    "groupLabel": "Construction",
+    "keywords": [
+      "reinforcement",
+      "reinforcing steel",
+      "steel bar",
+      "iron",
+      "armatura",
+      "željezo",
+      "šipka",
+      "betonsko željezo",
+      "construction",
+      "gradnja",
+      "gradilište"
+    ]
+  },
+  {
+    "id": "concrete-mixer",
+    "label": "Concrete mixer",
+    "group": "construction",
+    "groupLabel": "Construction",
+    "keywords": [
+      "cement mixer",
+      "mixer truck",
+      "concrete",
+      "cement",
+      "pour",
+      "miješalica",
+      "mikser",
+      "beton",
+      "betoniranje",
+      "construction",
+      "gradnja",
+      "gradilište"
+    ]
+  },
+  {
+    "id": "foundation-wall",
+    "label": "Foundation wall",
+    "group": "construction",
+    "groupLabel": "Construction",
+    "keywords": [
+      "footing",
+      "strip footing",
+      "basement wall",
+      "concrete",
+      "temeljni zid",
+      "temelj",
+      "zid",
+      "beton",
+      "construction",
+      "gradnja",
+      "gradilište"
+    ]
+  },
+  {
+    "id": "foundation",
+    "label": "Foundation",
+    "group": "construction",
+    "groupLabel": "Construction",
+    "keywords": [
+      "footing",
+      "base",
+      "house foundation",
+      "concrete",
+      "temelj",
+      "temelji",
+      "temeljna ploča",
+      "beton",
+      "construction",
+      "gradnja",
+      "gradilište"
+    ]
+  },
+  {
+    "id": "pipe",
+    "label": "Pipe",
+    "group": "construction",
+    "groupLabel": "Construction",
+    "keywords": [
+      "plumbing",
+      "sewer",
+      "drain",
+      "drainage",
+      "sewage",
+      "cijev",
+      "kanalizacija",
+      "odvod",
+      "odvodnja",
+      "construction",
+      "gradnja",
+      "gradilište"
+    ]
+  },
+  {
+    "id": "water-tap",
+    "label": "Water tap",
+    "group": "construction",
+    "groupLabel": "Construction",
+    "keywords": [
+      "faucet",
+      "tap",
+      "water supply",
+      "plumbing",
+      "water",
+      "slavina",
+      "pipa",
+      "vodovod",
+      "voda",
+      "construction",
+      "gradnja",
+      "gradilište"
+    ]
+  },
+  {
+    "id": "gravel",
+    "label": "Gravel",
+    "group": "construction",
+    "groupLabel": "Construction",
+    "keywords": [
+      "stones",
+      "rocks",
+      "crushed stone",
+      "aggregate",
+      "pebbles",
+      "šljunak",
+      "kamen",
+      "tucanik",
+      "nasip",
+      "construction",
+      "gradnja",
+      "gradilište"
+    ]
+  },
+  {
+    "id": "waterproofing",
+    "label": "Waterproofing",
+    "group": "construction",
+    "groupLabel": "Construction",
+    "keywords": [
+      "damp proofing",
+      "membrane",
+      "waterproof",
+      "moisture",
+      "sealing",
+      "hidroizolacija",
+      "izolacija",
+      "vlaga",
+      "membrana",
+      "construction",
+      "gradnja",
+      "gradilište"
+    ]
+  },
+  {
+    "id": "stairs",
+    "label": "Stairs",
+    "group": "construction",
+    "groupLabel": "Construction",
+    "keywords": [
+      "steps",
+      "staircase",
+      "stairway",
+      "entrance steps",
+      "stepenice",
+      "stube",
+      "stubište",
+      "ulaz",
+      "construction",
+      "gradnja",
+      "gradilište"
+    ]
+  },
+  {
+    "id": "floor-slab",
+    "label": "Floor slab",
+    "group": "construction",
+    "groupLabel": "Construction",
+    "keywords": [
+      "ceiling",
+      "slab",
+      "concrete slab",
+      "storey",
+      "deck",
+      "strop",
+      "ploča",
+      "međukatna konstrukcija",
+      "beton",
+      "construction",
+      "gradnja",
+      "gradilište"
+    ]
+  },
+  {
+    "id": "manhole",
+    "label": "Manhole",
+    "group": "construction",
+    "groupLabel": "Construction",
+    "keywords": [
+      "sewer",
+      "manhole cover",
+      "inspection chamber",
+      "shaft",
+      "drain",
+      "street",
+      "okno",
+      "šaht",
+      "reviziono okno",
+      "kanalizacija",
+      "poklopac",
+      "construction",
+      "gradnja",
+      "gradilište"
+    ]
+  },
+  {
+    "id": "terrace",
+    "label": "Terrace",
+    "group": "construction",
+    "groupLabel": "Construction",
+    "keywords": [
+      "patio",
+      "deck",
+      "decking",
+      "porch",
+      "outdoor",
+      "terasa",
+      "balkon",
+      "vrt",
+      "suncobran",
+      "construction",
+      "gradnja",
+      "gradilište"
+    ]
   }
 ]

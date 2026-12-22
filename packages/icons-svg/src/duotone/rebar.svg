@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="var(--icon-primary, currentColor)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 3H8a1 1 0 0 1 1 1V20a1 1 0 0 1 -1 1H6a1 1 0 0 1 -1 -1V4a1 1 0 0 1 1 -1Z" fill="var(--icon-secondary, currentColor)" stroke="none" fill-rule="evenodd"/>
+  <path d="M16 3H18a1 1 0 0 1 1 1V20a1 1 0 0 1 -1 1H16a1 1 0 0 1 -1 -1V4a1 1 0 0 1 1 -1Z" fill="var(--icon-secondary, currentColor)" stroke="none" fill-rule="evenodd"/>
+  <path d="M6 3H8a1 1 0 0 1 1 1V20a1 1 0 0 1 -1 1H6a1 1 0 0 1 -1 -1V4a1 1 0 0 1 1 -1Z"/>
+  <path d="M16 3H18a1 1 0 0 1 1 1V20a1 1 0 0 1 -1 1H16a1 1 0 0 1 -1 -1V4a1 1 0 0 1 1 -1Z"/>
+  <path d="M3 8H5M9 8H15M19 8H21M3 16H5M9 16H15M19 16H21"/>
+  <path d="M5 6L9 4.9M5 12.6L9 11.4M5 19.1L9 18M15 6L19 4.9M15 12.6L19 11.4M15 19.1L19 18"/>
+</svg>
